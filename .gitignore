@@ -1,0 +1,14 @@
+# Ignorer les métadonnées globales d'Eclipse (CRITIQUE)
+.metadata/
+
+# Ignorer les fichiers compilés
+bin/
+*.class
+*.jar
+
+# Ignorer les fichiers systèmes et temporaires
+.DS_Store
+*.log
+
+# Ignorer les dossiers de configuration locale d'IDE spécifiques (optionnel mais recommandé)
+.settings/
